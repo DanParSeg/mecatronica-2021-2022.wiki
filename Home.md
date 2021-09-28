@@ -7,3 +7,5 @@ Welcome to the mecatronica-2021-2022 wiki!
 #### nivel 4
 ##### nivel 5
 ###### nivel 6
+
+                                     se come los espacios             en blanco
