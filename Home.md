@@ -17,3 +17,5 @@ lista
 lista enumerada
 1. aaaaa
 2. asdasd
+
+**negrita** *cursiva*
