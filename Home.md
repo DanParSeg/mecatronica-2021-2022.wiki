@@ -1,0 +1,7 @@
+Welcome to the mecatronica-2021-2022 wiki!
+
+# encabezados
+# nivel 1
+## nivel 2
+### nivel 3
+#### nivel 4
