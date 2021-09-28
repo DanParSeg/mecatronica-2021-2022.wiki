@@ -20,12 +20,14 @@ lista enumerada
 
 **negrita** *cursiva*
 
-`int main(){
+```
+int main(){
 
 
 
 
 
 
-}`
+}
+```
 
