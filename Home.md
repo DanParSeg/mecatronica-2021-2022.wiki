@@ -20,7 +20,7 @@ lista enumerada
 
 **negrita** *cursiva*
 
-```
+```C++
 int main(){
 
 
