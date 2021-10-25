@@ -21,16 +21,21 @@
 
 
 ## Instrucciones
-4 bits de instruccion 12 bits parametros
+4 bits de instruccion 12 bits parametros      
 0. add R1 R2 00
 > R3=R1+R2
+
 1. sub R1 R2
 > R3=R1-R2
+
 2. addi R1 xxxx xxxx
 > R1=literal
+
 3. 
+
 4. and R1 R2 R3
 > R3=R1&&R2
+
 5. nand R1 R2 R3
 R3=!(R1&&R2)
 6. << R1 00
