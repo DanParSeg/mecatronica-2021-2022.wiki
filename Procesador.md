@@ -55,7 +55,7 @@ R0=0
 > R0=n\>\>R1
 
 8. copy R1 R2
-> copia los datos de un registro a otro
+> R2=R1 copia los datos de R1 en R2
 9. io param(1 bit)
 > if param==0 copia entradas a resultado
 > if param==1 copia resultado a salidas
