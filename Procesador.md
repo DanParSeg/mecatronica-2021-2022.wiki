@@ -44,7 +44,8 @@
 2. addi xxxx
 > R0=literal 4 bits
 
-3. 
+3. zero 0000
+R0=0
 
 4. and 0000
 > R0=R1&&R2
