@@ -1,16 +1,16 @@
 # Requerimientos
 
-## 16 registros: 4 bits por cada uno
-0. resultado (add sub && !&&)
-1. parametro1
-2. parametro2
-3. parametro3
+## 8 registros
 
-10. 8 entradas 1 bit
-11. 8 salidas 1 bit
+* R0 guarda resultado de operaciones (add sub && !&&)
+* R1
+* R2
+* R3
 
-14. PC
-15. flags
+* flags 
+* PC
+* RPin 8 entradas 1 bit
+* WPin 8 salidas 1 bit
 
 ##flags
 0. menor 
