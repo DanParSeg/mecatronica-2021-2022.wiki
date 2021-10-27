@@ -13,7 +13,7 @@
 * WPin 8 salidas 1 bit
 
 
-##flags      
+## flags      
 0. menor 
 1. menor igual 
 2. igual 
