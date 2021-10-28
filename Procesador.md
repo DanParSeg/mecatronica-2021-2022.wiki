@@ -40,7 +40,7 @@
 > R0=literal 4 bits
 
 3. zero 0000
-R0=0
+> R0=0
 
 4. and 0000
 > R0=R1&&R2
@@ -57,7 +57,7 @@ R0=0
 
 8. copy R1 R2
 > R2=R1 copia los datos de R1 en R2
-9. io param(1 bit)
+9. io 000param(1 bit)
 > if param==0 copia entradas a resultado
 > if param==1 copia resultado a salidas
 10. cmp
