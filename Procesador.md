@@ -37,7 +37,7 @@
 > R0=R1-R2
 
 2. addi xxxx
-> R0=literal 4 bits
+> R0=R1+literal 4 bits
 
 3. zero 0000
 > R0=0
@@ -75,3 +75,15 @@
 > reset de las flags
 15. 
 
+# Primer programa
+
+addi 3
+copy R0R2
+addi 2
+copy R0R1
+add 0
+
+R0 ahora vale 5!!!
+3+2=5
+
+23 88 22 84 00
