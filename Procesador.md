@@ -52,6 +52,8 @@
 > R0=R1<<n
 > podria usarlo para cargar literales de 8 bits con addi 
 
+>TODO:pasa algo raro con las instrucciones shift, investiga. 
+
 7. right 0 n(3bits)
 > R0=n\>\>R1
 
@@ -65,8 +67,10 @@
 11. jump flag(3 bit)
 > salta a la direccion R1 si la flag correspondiente esta a 1.
 
-12. ld R1 R2 xx
-13. st R1 R2 R3
+12. ld 0000
+> guarda en R0 el valor de la direccion de memoria R1
+13. st 0000
+> guarda en la direccion de memoria R1 el valor R2
 14. frst
 > reset de las flags
 15. 
