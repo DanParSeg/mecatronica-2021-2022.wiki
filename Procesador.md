@@ -75,8 +75,8 @@
 15. 
 
 # Primeros programas
-3+2=5
 
+`3+2=5`
 `
 addi 3
 copy R0R2
