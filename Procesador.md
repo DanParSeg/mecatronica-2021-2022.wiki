@@ -143,8 +143,7 @@ addi 1 21
 copy R0 R3 83
 
 loop:(6)
-copy R3 R0 8c
-copy R0 R1 81
+copy R3 R1 8d
 add 00
 copy R1 R2 86
 copy R0 R3 83
@@ -155,7 +154,7 @@ copy R0 R1 81
 jump 8 b8
 
 30 31 32 33 21 83 
-8c 81 00 86 83
+8d 00 86 83
 30 26 81 b8
 
 
