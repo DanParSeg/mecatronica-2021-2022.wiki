@@ -38,11 +38,9 @@
 
 2. addi xxxx
 > R0=R1+literal 4 bits
->todo addi deberia ser de r0
 
-3. zero 0000
-> R0=0
->todo zero deberia tener como parametro el registro para evitar un copy despues
+3. zero 00Rn
+> Rn=0
 
 4. and 0000
 > R0=R1&&R2
@@ -53,13 +51,11 @@
 6. left 0 n(3 bits)
 > R0=R1<<n
 > podria usarlo para cargar literales de 8 bits con addi 
-> todo deberia ser de r0
 
 >TODO:pasa algo raro con las instrucciones shift, investiga. 
 
 7. right 0 n(3bits)
 > R0=n\>\>R1
-> todo deberia ser de r0
 
 8. copy Ra Rb
 > Rb=Ra copia los datos de Ra a Rb
