@@ -37,7 +37,7 @@
 > R0=R1-R2
 
 2. addi xxxx
-> R0=R1+literal 4 bits
+> R0=R0+literal 4 bits
 
 3. zero 00Rn
 > Rn=0
@@ -49,13 +49,11 @@
 > R0=!(R1&&R2)
 
 6. left 0 n(3 bits)
-> R0=R1<<n
+> R0=R0<<n
 > podria usarlo para cargar literales de 8 bits con addi 
 
->TODO:pasa algo raro con las instrucciones shift, investiga. 
-
 7. right 0 n(3bits)
-> R0=n\>\>R1
+> R0=n\>\>R0
 
 8. copy Ra Rb
 > Rb=Ra copia los datos de Ra a Rb
@@ -64,8 +62,9 @@
 > if param==1 copia resultado a salidas
 10. cmp
 > actualiza las flags con el resultado de la comparacion
-11. jump flag(3 bit)
+11. jump flag(4 bit)
 > salta a la direccion R1 si la flag correspondiente esta a 1.
+>todo arreglar indeterminacion
 
 12. ld 0000
 > guarda en R0 el valor de la direccion de memoria R1
@@ -114,5 +113,48 @@ zero
 
 prueba los shift
 21 2f 60 60 60 70 70 70 70 70 70 70 70
+
+prueba la resta
+30 25 81 30 23 82 10 30 31 32 
+
+prueba and / nand
+30 25 81 30 23 82 40 30 31 32
+30 25 81 30 23 82 50 30 31 32
+
+prueba jump
+
+zero R0 30
+addi F 2F #muestro el valor F en los led
+zero R0 30
+addi 0 20 #direccion 0
+copy 01 81 #ahora en R1 esta la direccion
+jump 8 b8 #salta a la direccion R1 independientemente de las flags
+30 2F 30 20 81 b8
+
+fibonacci
+
+la instruccion jump es indeterminada, a veces salta sin sumar, otras sumando, otras se queda atascada.
+
+zero R0 30
+zero R1 31
+zero R2 32
+zero R3 33
+addi 1 21
+copy R0 R2 82
+
+loop:(6)
+copy R3 R0 8c
+copy R0 R1 81
+add 00
+copy R1 R2 87
+copy R0 R3 83
+addi loop(6) 26
+copy R0 R1 81
+jump 8 b8
+
+
+
+30 31 32 33 21 82 8c 81 00 87 83 26 81 b8
+
 
 
