@@ -38,9 +38,11 @@
 
 2. addi xxxx
 > R0=R1+literal 4 bits
+>todo addi deberia ser de r0
 
 3. zero 0000
 > R0=0
+>todo zero deberia tener como parametro el registro para evitar un copy despues
 
 4. and 0000
 > R0=R1&&R2
@@ -51,14 +53,16 @@
 6. left 0 n(3 bits)
 > R0=R1<<n
 > podria usarlo para cargar literales de 8 bits con addi 
+> todo deberia ser de r0
 
 >TODO:pasa algo raro con las instrucciones shift, investiga. 
 
 7. right 0 n(3bits)
 > R0=n\>\>R1
+> todo deberia ser de r0
 
-8. copy R1 R2
-> R2=R1 copia los datos de R1 en R2
+8. copy Ra Rb
+> Rb=Ra copia los datos de Ra a Rb
 9. io 000param(1 bit)
 > if param==0 copia entradas a resultado
 > if param==1 copia resultado a salidas
@@ -79,11 +83,36 @@
 
 addi 3
 copy R0R2
+zero
 addi 2
 copy R0R1
 add 0
+zero
 
 R0 ahora vale 5!!!
 3+2=5
 
-23 82 22 81 00
+23 82 30 22 81 00 30
+
+programa para probar addi y zero
+hace addi y zero de los numeros del 0 al F
+20 30 21 30 22 30 23 30 24 30 25 30
+26 30 27 30 28 30 29 30 2a 30 2b 30
+2c 30 2d 30 2e 30 2f 30
+
+programa para probar copy
+addi 9
+copy R0R0
+copy R0R1
+copy R0R2
+copy R0R3
+zero 0
+
+copy R1R0
+zero
+copy R2R0
+zero
+copy R3R0
+zero
+29 80 81 82 83 30     84 30 88 30 8c 30
+
