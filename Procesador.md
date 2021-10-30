@@ -75,7 +75,7 @@
 > reset de las flags
 15. 
 
-# Primer programa
+# Primeros programas
 
 addi 3
 copy R0R2
@@ -111,4 +111,8 @@ zero
 copy R3R0
 zero
 29 80 81 82 83 30     84 30 88 30 8c 30
+
+prueba los shift
+21 2f 60 60 60 70 70 70 70 70 70 70 70
+
 
