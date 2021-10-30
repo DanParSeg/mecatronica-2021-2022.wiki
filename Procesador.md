@@ -140,20 +140,23 @@ zero R1 31
 zero R2 32
 zero R3 33
 addi 1 21
-copy R0 R2 82
+copy R0 R3 83
 
 loop:(6)
 copy R3 R0 8c
 copy R0 R1 81
 add 00
-copy R1 R2 87
+copy R1 R2 86
 copy R0 R3 83
+
+zero R0 30
 addi loop(6) 26
 copy R0 R1 81
 jump 8 b8
 
-30 31 32 33 21 82 
-8c 81 00 87 83 25 81 b8
+30 31 32 33 21 83 
+8c 81 00 86 83
+30 26 81 b8
 
 
 
