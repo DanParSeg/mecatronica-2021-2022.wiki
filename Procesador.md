@@ -76,6 +76,7 @@
 
 # Primeros programas
 3+2=5
+
 `
 addi 3
 copy R0R2
@@ -90,9 +91,10 @@ R0 ahora vale 5!!!
 `
 
 
-`
+
 programa para probar addi y zero
-hace addi y zero de los numeros del 0 al F
+`
+#hace addi y zero de los numeros del 0 al F
 20 30 21 30 22 30 23 30 24 30 25 30
 26 30 27 30 28 30 29 30 2a 30 2b 30
 2c 30 2d 30 2e 30 2f 30
