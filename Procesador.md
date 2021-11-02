@@ -64,8 +64,7 @@
 > actualiza las flags con el resultado de la comparacion
 11. jump flag(4 bit)
 > salta a la direccion R1 si la flag correspondiente esta a 1.
->todo arreglar indeterminacion
-
+> todo: bug? la instruccion de salto escribe cosas en R0
 12. ld 0000
 > guarda en R0 el valor de la direccion de memoria R1
 13. st 0000
