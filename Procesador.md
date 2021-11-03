@@ -84,6 +84,8 @@ addi 2
 copy r0r2
 add
 ```
+da como salida:  
+text: 30 27 81 30 22 82 00 
 
 
 ### Sintaxis especial
