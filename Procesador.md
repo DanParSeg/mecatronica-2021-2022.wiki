@@ -33,7 +33,6 @@
      
 0. add 0000
 > R0=R1+R2
-> actualiza el flag de overflow
 
 1. sub 0000
 > R0=R1-R2
@@ -50,23 +49,21 @@
 5. nand 0000
 > R0=!(R1&&R2)
 
-6. left 0 n(3 bits)
-> R0=R0<<n
-> podria usarlo para cargar literales de 8 bits con addi 
+6. left 0000
+> R0=R0<<
 
-7. right 0 n(3bits)
+7. right 0000
 > R0=n\>\>R0
 
 8. copy Ra Rb
 > Rb=Ra copia los datos de Ra a Rb
-9. io 000param(1 bit)
-> if param==0 copia entradas a resultado
-> if param==1 copia resultado a salidas
+9. io 000a(1 bit)
+> if a==0 copia RPin a R0
+> if a==1 copia R0 a WPin 
 10. cmp
 > actualiza las flags con el resultado de la comparacion
 11. jump flag(4 bit)
 > salta a la direccion R1 si la flag correspondiente esta a 1.
-> todo: bug? la instruccion de salto escribe cosas en R0
 12. ld 0000
 > guarda en R0 el valor de la direccion de memoria R1
 13. st 0000
