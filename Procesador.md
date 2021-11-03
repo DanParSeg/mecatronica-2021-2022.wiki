@@ -74,14 +74,16 @@
 traduce de ensamblador a código máquina para que programar sea más cómodo.
 por ejemplo:
 
-`#7+2  
-zero r0  
-addi 7  
-copy r0r1  
-zero r0  
-addi 2  
-copy r0r2  
-add  `  
+```
+#7+2
+zero r0
+addi 7
+copy r0r1 
+zero r0
+addi 2
+copy r0r2
+add
+```
 
 
 ### Sintaxis especial
