@@ -70,12 +70,26 @@
 > reset de las flags
 15.
 
-##Ensamblador
-###Sintaxis especial
+## Ensamblador
+traduce de ensamblador a código máquina para que programar sea más cómodo.
+por ejemplo:
+
+`
+#7+2
+zero r0
+addi 7
+copy r0r1
+zero r0
+addi 2
+copy r0r2
+add
+`
+
+### Sintaxis especial
 * "\#" al principio de una linea es un comentario
 * "define :nombre valor" para definir una constante
 > los nombres de constantes deben empezar por ":"
 * "data arg0 arg1 arg2..." para escribir en la memoria de datos
-* :tag para definir una etiqueta
+* ":tag" para definir una etiqueta
 > el postprocesador sustituirá todas las etiquetas por el numero de instrucción siguiente (en hexadecimal)
 * ignora lineas vacías, espacios y tabuladores al principio y final de cada linea
