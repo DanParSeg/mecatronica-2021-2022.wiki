@@ -12,7 +12,13 @@ r1, r2 are usually args of the operations
 r0 is usually the result
 
 ALU and control:
-TODO: poner operaciones
+tipo r0=r1xr2  add sub and nand    argumentos:           reads: r1,r2     writes: r0
+tipo r0=xr0    left right addi     argumentos: r0        reads: r0        writes: r0
+tipo rn=rm     copy                argumentos: rn rm     reads: rn        writes: rm
+tipo rn=0      zero                argumentos: rn        reads: rn        writes: rn
+tipo addr      ld st               argumentos: r1,r2     reads: r0        writes: r0
+tipo flags     frst cmp            argumentos: r1,r2     reads: r0        writes: r0
+tipo especial  io jump             argumentos: r1,r2     reads: r0        writes: r0
 
 Flags:
 TODO: poner flags
