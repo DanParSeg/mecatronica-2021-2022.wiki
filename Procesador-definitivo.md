@@ -32,4 +32,10 @@ cache, stack, load ram from external drive, upgrade immediate load, instruction 
 
 external assembler:
 generates hex data that can be pasted directly into program and data memories
+
+programs:
+9-7
+bubblesort
+fibonacci
+siguelineas
 ```
