@@ -12,15 +12,39 @@ r1, r2 are usually args of the operations
 r0 is usually the result
 
 ALU and control:
-tipo r0=r1xr2  add sub and nand    argumentos:           reads: r1,r2     writes: r0
-tipo r0=xr0    left right addi     argumentos: r0        reads: r0        writes: r0
 
-tipo rn=rm     copy                argumentos: rn rm     reads: rn        writes: rm
-tipo rn=0      zero                argumentos: rn        reads:           writes: rn
-tipo addr      st                  argumentos: r1,r2     reads: r1        writes: r0
-tipo addr      ld                  argumentos: r1        reads: r1        writes: r0
-tipo flags     frst cmp            argumentos: r1,r2     reads: r0        writes: r0
-tipo especial  io jump             argumentos: r1,r2     reads: r0        writes: r0
+0  add    args:           reads: r1,r2     writes: r0
+    
+1  sub    args:           reads: r1,r2     writes: r0
+    
+2  addi   args: 4bits     reads: r0        writes: r0
+    
+3  zero   args: rn        reads:           writes: rn
+    
+4  and    args:           reads: r1,r2     writes: r0
+    
+5  nand   args:           reads: r1,r2     writes: r0
+    
+6  left   args:           reads: r0        writes: r0
+    
+7  right  args:           reads: r0        writes: r0
+    
+8  copy   args: rn,rm     reads: rn        writes: rm
+    
+9  io     args:           reads: r0        writes: r0
+    
+10 cmp    args:           reads: r1,r2     writes: flags
+    
+11 jump   args: flag_sel  reads: r0        writes: r0
+    
+12 ld     args:           reads: r1,data   writes: r0
+    
+13 st     args:           reads: r1,r2     writes: r0,data
+    
+14 frst   args:           reads:           writes: flags
+    
+15 
+
 
 Flags:
 TODO: poner flags
