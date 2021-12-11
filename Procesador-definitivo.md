@@ -14,35 +14,35 @@ r0 is usually the result
 ALU and control:
 
 0  add    args:           reads: r1,r2     writes: r0
-    
+    r0=r1+r2
 1  sub    args:           reads: r1,r2     writes: r0
-    
-2  addi   args: 4bits     reads: r0        writes: r0
-    
+    r0=r1-r2
+2  addi   args: literal   reads: r0        writes: r0
+    r0=r0+literal (4 bits)
 3  zero   args: rn        reads:           writes: rn
-    
+    rn=0
 4  and    args:           reads: r1,r2     writes: r0
-    
+    r0=r1&&r2
 5  nand   args:           reads: r1,r2     writes: r0
-    
+    r0=!(r1&&r2)
 6  left   args:           reads: r0        writes: r0
-    
+    r0<<1
 7  right  args:           reads: r0        writes: r0
-    
+    r0>>1
 8  copy   args: rn,rm     reads: rn        writes: rm
-    
+    rm=rn
 9  io     args:           reads: r0        writes: r0
     
 10 cmp    args:           reads: r1,r2     writes: flags
-    
-11 jump   args: flag_sel  reads: r0        writes: r0
+    flags=result
+11 jump   args: flag_sel  reads: r1        writes: pc
     
 12 ld     args:           reads: r1,data   writes: r0
-    
+    r0=data (en &r1)
 13 st     args:           reads: r1,r2     writes: r0,data
-    
+    data=r2 (en &r1)
 14 frst   args:           reads:           writes: flags
-    
+    flags=0
 15 
 
 
