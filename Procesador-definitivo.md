@@ -17,8 +17,8 @@ ALU and control:
     r0=r1+r2
 1  sub    args:           reads: r1,r2     writes: r0
     r0=r1-r2
-2  addi   args: literal   reads: r0        writes: r0
-    r0=r0+literal (4 bits)
+2  addi   args: lit   reads: r0        writes: r0
+    r0=r0+lit (4 bits)
 3  zero   args: rn        reads:           writes: rn
     rn=0
 4  and    args:           reads: r1,r2     writes: r0
