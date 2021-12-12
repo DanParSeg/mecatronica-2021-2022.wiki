@@ -43,7 +43,7 @@ ALU and control:
     data=r2 (en &r1)
 14 frst   args:           reads:           writes: flags
     flags=0
-15 
+15 not used
 
 
 Flags:
